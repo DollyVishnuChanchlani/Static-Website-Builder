@@ -1,0 +1,19 @@
+{
+  "name": "website-builder",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@google/genai": "^2.15.0",
+    "@google/generative-ai": "^0.24.1",
+    "express": "^5.2.1",
+    "readline-sync": "^1.4.10",
+    "socket.io": "^4.8.3"
+  }
+}
