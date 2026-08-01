@@ -1,5 +1,7 @@
 # Static-Website-Builder
 
+Creating a cursor that builds static website
+
 npm init
 npm i @google/genai
 npm install readline-sync
